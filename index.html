@@ -13,26 +13,21 @@
     <link href="style.css" rel="stylesheet" />
 </head>
 
-<body>
-    <header class="py-4 border-bottom bg-success text-white">
-        <div class="container">
-            <h1 class="h4 m-0">Class Schedules:</h1>
-        </div>
-    </header>
+<body class="">
 
-    <main class="container py-5">
+    <main class="container py-5 ">
         <!-- Row 1: Controls in a centered card -->
         <div class="row justify-content-center mb-4">
             <div class="col-12 col-md-8 col-lg-6">
                 <div class="card-body text-center">
                     <div class="btn-toolbar gap-2 mb-3 justify-content-center" role="toolbar">
-                        <div class="dropdown">
-                            <select id="Schedule">
+                        <div class="dropdown border border-2">
+                            <select id="Schedule" class="text-center fs-2">
                                 <option value="option1">Jason Bach</option>
                                 <option value="option2">Anthony Brigante</option>
                                 <option value="option3">Wyatt Bedor</option>
-                                <option value="option4">Hank's Boyfriend</option>
-                                <option value="option4">James' Boyfriend</option>
+                                <option value="option4">Camaro Owner</option>
+                                <option value="option5">#1 Football Player</option>
                             </select>
                         </div>
                     </div>
@@ -42,9 +37,8 @@
 
         <!-- Row 2: Wide output area -->
         <div class="row justify-content-center">
-            <div class="col-12 col-xl-10">
-                <div id="out" class="border rounded p-3 bg-light text-center fs-2">
-
+            <div class="col-12 col-xl-10 d-none" id="remove">
+                <div id="out" class="border rounded p-3 bg-success text-center fs-2 justify-content-center">
                 </div>
             </div>
         </div>
