@@ -1,0 +1,51 @@
+[
+    {
+        "className": "BCC English",
+        "teacher": "Matthew Sauter",
+        "roomNumber": "E111",
+        "period": "1",
+        "subjectArea": "English"
+    },
+    {
+        "className": "Financial Literacy",
+        "teacher": "Kevin Morgan",
+        "roomNumber": "A132",
+        "period": "2",
+        "subjectArea": "Buisness"
+    },
+    {
+        "className": "Advanced Algebra and Trig",
+        "teacher": "William Daley",
+        "roomNumber": "A223",
+        "period": "3",
+        "subjectArea": "Math"
+    },
+    {
+        "className": "Applied Art",
+        "teacher": " Johanna Zeller",
+        "roomNumber": "D105",
+        "period": "4",
+        "subjectArea": "Art"
+    },
+    {
+        "className": "Senior Leave",
+        "teacher": "Katherine Tsakiris",
+        "roomNumber": "Media",
+        "period": "5",
+        "subjectArea": "Recess"
+    },
+    {
+        "className": "physical Ed",
+        "teacher": "Scollo Lindsay",
+        "roomNumber": "Gym",
+        "period": "6",
+        "subjectArea": "Gym"
+    },
+    {
+        "className": "Honors NJIT Web Design",
+        "teacher": "Greg Kilgore",
+        "roomNumber": "B111",
+        "period": "7",
+        "subjectArea": "Hell"
+    }
+]
